@@ -1,0 +1,8 @@
+192.0.2.10 - - [10/Jul/2026:10:00:01 +0000] "GET /index.html HTTP/1.1" 200 1024 "-" "Mozilla/5.0"
+192.0.2.11 - - [10/Jul/2026:10:00:03 +0000] "GET /assets/app.css HTTP/1.1" 200 2048 "https://example.test/index.html" "Mozilla/5.0"
+192.0.2.10 - - [10/Jul/2026:10:00:05 +0000] "GET /api/items HTTP/1.1" 200 512 "https://example.test/index.html" "curl/8.0"
+198.51.100.7 - - [10/Jul/2026:10:00:08 +0000] "POST /api/items HTTP/1.1" 201 96 "-" "curl/8.0"
+203.0.113.9 - - [10/Jul/2026:10:00:13 +0000] "GET /missing HTTP/1.1" 404 128 "-" "Mozilla/5.0"
+192.0.2.11 - - [10/Jul/2026:10:00:21 +0000] "GET /api/items HTTP/1.1" 200 512 "https://example.test/index.html" "Mozilla/5.0"
+198.51.100.7 - - [10/Jul/2026:10:00:34 +0000] "GET /index.html HTTP/1.1" 304 0 "-" "Mozilla/5.0"
+203.0.113.42 - - [10/Jul/2026:10:00:55 +0000] "DELETE /api/items/7 HTTP/1.1" 500 64 "-" "curl/8.0"

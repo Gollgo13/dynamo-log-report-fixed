@@ -1,0 +1,32 @@
+artifacts = ["/app/report.json"]
+
+[task]
+name = "dynamo/log-report"
+description = "Parse an access log into a small JSON traffic report."
+
+[metadata]
+category = "software_engineering"
+subcategory = "data_processing"
+task_objective = ["log_analysis"]
+artifact_type = ["json_file"]
+expert_time_estimate_hours = 0.3
+model_tested = "GPT-5.4"
+agent_tested = "Terminus-2"
+difficulty_explanation = "The task is straightforward scripting work: parse a small local access log, aggregate a few fields, and write deterministic JSON."
+solution_explanation = "The reference solution reads /app/access.log, parses each combined-log line, counts total requests, status-code frequencies, per-path hits, unique IP addresses, and the top path, then writes /app/report.json."
+verification_explanation = "The verifier loads /app/report.json and checks each success criterion against the expected values computed from the bundled access log."
+
+[verifier]
+timeout_sec = 120.0
+
+[agent]
+timeout_sec = 120.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240
+gpus = 0
+allow_internet = true
+mcp_servers = []
